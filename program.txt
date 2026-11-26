@@ -1,0 +1,12 @@
+# Lines starting with '#' are comments
+# Preloads (optional) — applied to initial state:
+R2 = 10
+R3 = 20
+R5 = 5
+MEM[14] = 99
+
+# Instructions:
+ADDI R1, R2, 5
+ADD  R4, R1, R3
+LW   R6, 14(R0)
+ADD  R7, R6, R1
